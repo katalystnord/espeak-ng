@@ -85,6 +85,9 @@ test_phon sv "tR'e: g'ONER" "tre ggr"
 # ... but not without the dot
 test_phon sv "k,o:'El" "kl"
 
+# Swedish decimal comma
+test_phon sv "tR'e: k'Oma f'Em mIlj'u:nER" "3,5 miljoner"
+
 #----- Emoji [http://www.unicode.org/reports/tr51/tr51-12.html] -----
 
 # ED-3 - emoji_character
